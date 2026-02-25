@@ -1,0 +1,5 @@
+# ignore file type .csv
+*.csv
+
+# next file type to ignore
+
